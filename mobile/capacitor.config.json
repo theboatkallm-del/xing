@@ -1,0 +1,9 @@
+{
+  "appId": "al.lojaxing.app",
+  "appName": "Xing",
+  "webDir": "www",
+  "backgroundColor": "#0a3a20",
+  "android": {
+    "allowMixedContent": false
+  }
+}

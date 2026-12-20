@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#1d7a47"/>
+      <stop offset="1" stop-color="#0a3a20"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <!-- Çun mbi çun: Xingu i madh. Gjithçka brenda rrethit të sigurt të ikonës Android. -->
+  <g transform="translate(512 470)">
+    <g transform="rotate(-12) translate(-70 0)">
+      <rect x="-110" y="-155" width="220" height="308" rx="26" fill="#ffffff" stroke="#0a3a20" stroke-width="8"/>
+      <text x="-84" y="-92" font-family="Georgia, serif" font-weight="700" font-size="66" fill="#16181d">J</text>
+      <text x="0" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="160" fill="#16181d">♠</text>
+    </g>
+    <g transform="rotate(10) translate(70 20)">
+      <rect x="-110" y="-155" width="220" height="308" rx="26" fill="#ffffff" stroke="#0a3a20" stroke-width="8"/>
+      <text x="-84" y="-92" font-family="Georgia, serif" font-weight="700" font-size="66" fill="#c8102e">J</text>
+      <text x="0" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="160" fill="#c8102e">♥</text>
+    </g>
+    <rect x="-150" y="168" width="300" height="104" rx="52" fill="#f2c14e" stroke="#0a3a20" stroke-width="10"/>
+    <text x="0" y="246" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="84" fill="#2b2003">XING</text>
+  </g>
+</svg>
